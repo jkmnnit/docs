@@ -1,0 +1,56 @@
+[debug] [2026-03-03T20:21:48.911Z] ----------------------------------------------------------------------
+[debug] [2026-03-03T20:21:48.917Z] Command:       /home/jiten/.nvm/versions/node/v20.20.0/bin/node /home/jiten/.nvm/versions/node/v20.20.0/bin/firebase init
+[debug] [2026-03-03T20:21:48.918Z] CLI Version:   15.8.0
+[debug] [2026-03-03T20:21:48.918Z] Platform:      linux
+[debug] [2026-03-03T20:21:48.918Z] Node Version:  v20.20.0
+[debug] [2026-03-03T20:21:48.918Z] Time:          Tue Mar 03 2026 20:21:48 GMT+0000 (Coordinated Universal Time)
+[debug] [2026-03-03T20:21:48.918Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  /mnt/c/Users/jiten/Downloads/gurugram.online
+
+Before we get started, keep in mind:
+
+  * You are currently outside your home directory
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-03-03T20:23:39.041Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-03T20:23:39.042Z] > authorizing via signed-in user (jitendrakumar1415@gmail.com)
+[debug] [2026-03-03T20:23:39.045Z] Checked if tokens are valid: true, expires at: 1772572794967
+[debug] [2026-03-03T20:23:39.045Z] Checked if tokens are valid: true, expires at: 1772572794967
+[debug] [2026-03-03T20:23:39.048Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2026-03-03T20:23:39.874Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-03-03T20:23:39.877Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] 
+=== Hosting Setup
+[debug] [2026-03-03T20:23:49.385Z] Checked if tokens are valid: true, expires at: 1772572794967
+[debug] [2026-03-03T20:23:49.386Z] Checked if tokens are valid: true, expires at: 1772572794967
+[debug] [2026-03-03T20:23:49.386Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/upipaymen [none]
+[debug] [2026-03-03T20:23:49.789Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/upipaymen 200
+[debug] [2026-03-03T20:23:49.789Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/upipaymen {"projectId":"upipaymen","projectNumber":"786853725722","displayName":"UPIPaymen","name":"projects/upipaymen","resources":{"hostingSite":"upipaymen","realtimeDatabaseInstance":"upipaymen"},"state":"ACTIVE","etag":"1_e1db0a5e-6d94-4e9d-82b7-f97ad9bab5a5"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 
+[info] 
+[info] i  Didn't detect a .git folder. Assuming /mnt/c/Users/jiten/Downloads/gurugram.online is the project root. 
+[info] i  Authorizing with GitHub to upload your service account to a GitHub repository's secrets store. 
+[info] 
+[info] Visit this URL on this device to log in:
+[info] https://github.com/login/oauth/authorize?client_id=89cf50f02ac6aaed3484&state=868075234&redirect_uri=http%3A%2F%2Flocalhost%3A9005&scope=read%3Auser%20repo%20public_repo
+[info] 
+[info] Waiting for authentication...
